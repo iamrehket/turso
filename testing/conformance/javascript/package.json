@@ -12,7 +12,7 @@
     "test:libsql-client": "COMPAT_PROVIDER=libsql-client ava __test__/compat.test.js"
   },
   "devDependencies": {
-    "ava": "^6.4.1"
+    "ava": "^8.6.0"
   },
   "dependencies": {
     "@tursodatabase/serverless": "../../../serverless/javascript",
